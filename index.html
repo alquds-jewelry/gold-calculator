@@ -351,7 +351,7 @@ body:not(.sell-mode) .sell-only { display: none !important; }
   <div class="ref-price" id="refPrice" style="display:none;">
     <span class="ref-price-label" id="refPriceLabel">الأسعار المرجعية اليوم</span>
     <div class="ref-price-row active" id="refRowSell">
-      <span class="ref-row-title">سعر البيع <small>(لو هتشتري)</small></span>
+      <span class="ref-row-title">سعر الشراء <small>(لو هتشتري دهب)</small></span>
       <div class="ref-price-grid">
         <div class="ref-price-item"><span class="ref-price-karat">18 عيار</span><span class="ref-price-value" id="refSell18">—</span></div>
         <div class="ref-price-item"><span class="ref-price-karat">21 عيار</span><span class="ref-price-value" id="refSell21">—</span></div>
@@ -359,7 +359,7 @@ body:not(.sell-mode) .sell-only { display: none !important; }
       </div>
     </div>
     <div class="ref-price-row" id="refRowBuy">
-      <span class="ref-row-title">سعر الشراء <small>(لو هتبيع)</small></span>
+      <span class="ref-row-title">سعر البيع <small>(لو هتبيع دهب)</small></span>
       <div class="ref-price-grid">
         <div class="ref-price-item"><span class="ref-price-karat">18 عيار</span><span class="ref-price-value" id="refBuy18">—</span></div>
         <div class="ref-price-item"><span class="ref-price-karat">21 عيار</span><span class="ref-price-value" id="refBuy21">—</span></div>
@@ -461,13 +461,14 @@ function setMode(mode) {
   calculate();
 }
 
-// هشتري ذهب (الزبون هيشتري منّا) → نوريه سعر "البيع" = السعر الأعلى.
-// هبيع ذهب (الزبون هيبيعلنا) → نوريه سعر "الشراء" = السعر الأقل.
+// التسمية من ناحية الزبون:
+// هشتري ذهب → "سعر الشراء" = السعر الأعلى.
+// هبيع ذهب → "سعر البيع" = السعر الأقل.
 // بنختار الأعلى/الأقل بالقيمة نفسها مش باسم الخانة، عشان لو أي مصدر قلب الاتنين يفضل الموقع صح تلقائي.
 function refPriceLabelArabic() {
-  return isSellMode() ? 'شراء' : 'بيع';
+  return isSellMode() ? 'بيع' : 'شراء';
 }
-// السعرين لكل عيار: high = سعر البيع (التاجر بيبيع بيه)، low = سعر الشراء (التاجر بيشتري بيه).
+// السعرين لكل عيار: high = سعر الشراء (لو الزبون هيشتري)، low = سعر البيع (لو الزبون هيبيع).
 function refPricePair(d, karat) {
   if (!d) return null;
   const vals = [d[`karat${karat}_buy`], d[`karat${karat}_sell`]]
@@ -985,13 +986,19 @@ if ('serviceWorker' in navigator) {
   });
 }
 
-window.onload = function() {
+// بنبدأ أول ما الصفحة نفسها تجهز، من غير ما نستنى الخطوط والأيقونات وجوجل أناليتكس يخلصوا تحميل.
+function initCalculator() {
   renderPieces();
   loadReferencePrice();
   if (isStandaloneDisplay()) {
     document.getElementById('installBtn').classList.add('hidden');
   }
-};
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initCalculator);
+} else {
+  initCalculator();
+}
 </script>
 </body>
 </html>
