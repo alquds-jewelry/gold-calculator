@@ -1,53 +1,75 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-17T16:50:54+02:00",
+  "checked_at": "2026-12-17T21:43:39+02:00",
   "sources": {
     "goldbullioneg.com": {
       "chosen": {
         "24": {
-          "buy": 6640,
-          "sell": 6617,
+          "buy": 6663,
+          "sell": 6640,
           "dir": "after",
           "pos": 2799,
-          "snippet": "الفتح           كل العيارات · جنيه للجرام شراء / بيع        عيار 24   6,640   6,617   ▼ 34 ج (0.51%)       عيار 22   6,087   6,066   ▼ 31 ج (0.51%)       عيار 21   5,810   5,790   ▼ 30 ج (0.52%)       عيار 18   4,980   4,963"
+          "snippet": "الفتح           كل العيارات · جنيه للجرام شراء / بيع        عيار 24   6,663   6,640   ▼ 11 ج (0.17%)       عيار 22   6,108   6,087   ▼ 10 ج (0.16%)       عيار 21   5,830   5,810   ▼ 10 ج (0.17%)       عيار 18   4,997   4,980"
         },
         "21": {
-          "buy": 5810,
-          "sell": 5790,
+          "buy": 5830,
+          "sell": 5810,
           "dir": "after",
           "pos": 2643,
-          "snippet": "غة 54.37   ·   تحديث لحظي          سعر الذهب اليوم في مصر · عيار 21       شراء من المحل   5,810   ج        بيع للمحل   5,790   ج         ▼ 30 ج (0.51%) منذ الفتح           كل العيارات · جنيه للجرام شراء / بيع        عيار 24   6"
+          "snippet": "غة 54.20   ·   تحديث لحظي          سعر الذهب اليوم في مصر · عيار 21       شراء من المحل   5,830   ج        بيع للمحل   5,810   ج         ▼ 10 ج (0.17%) منذ الفتح           كل العيارات · جنيه للجرام شراء / بيع        عيار 24   6"
         },
         "18": {
-          "buy": 4980,
-          "sell": 4963,
+          "buy": 4997,
+          "sell": 4980,
           "dir": "after",
           "pos": 2940,
-          "snippet": "0.51%)       عيار 21   5,810   5,790   ▼ 30 ج (0.52%)       عيار 18   4,980   4,963   ▼ 26 ج (0.52%)       عيار 14   3,873   3,859   ▼ 20 ج (0.52%)                    الدولار   54.20 ج   بيع 54.10     ▼ 0.17 (0.31%)          ال"
+          "snippet": "0.16%)       عيار 21   5,830   5,810   ▼ 10 ج (0.17%)       عيار 18   4,997   4,980   ▼ 9 ج (0.18%)       عيار 14   3,887   3,873   ▼ 6 ج (0.15%)                    الدولار   54.20 ج   بيع 54.10     ▼ 0.17 (0.31%)          الأو"
         }
       }
     },
     "gold-era.eg": {
-      "error": "could not render https://gold-era.eg/ar/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8/ (PWFAIL:Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://gold-era.eg/ar/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8/\", waiting until \"domcontentloaded\"\n\n)"
+      "chosen": {
+        "24": [
+          6674.29,
+          6628.57
+        ],
+        "21": [
+          5840.0,
+          5800.0
+        ],
+        "18": [
+          5005.71,
+          4971.43
+        ]
+      }
     },
     "isagha.com": {
       "chosen": {
         "18": [
-          4992.75,
-          4950.0
+          5010.0,
+          4967.25
         ],
         "21": [
-          5825.0,
-          5775.0
+          5845.0,
+          5795.0
         ],
         "24": [
-          6657.25,
-          6600.0
+          6680.0,
+          6622.75
         ]
       }
     },
     "bulliontradingcenter.com": {
-      "chosen": {}
+      "chosen": {
+        "21": [
+          5859.3,
+          5788.1
+        ],
+        "24": [
+          6695.56,
+          6614.2
+        ]
+      }
     }
   },
   "combine": {
@@ -55,17 +77,27 @@
       "status": "median of agreeing sources",
       "used": [
         "goldbullioneg.com",
-        "isagha.com"
+        "gold-era.eg",
+        "isagha.com",
+        "bulliontradingcenter.com"
       ],
       "dropped": [],
       "candidates": {
         "goldbullioneg.com": [
-          6640,
-          6617
+          6663,
+          6640
+        ],
+        "gold-era.eg": [
+          6674.29,
+          6628.57
         ],
         "isagha.com": [
-          6657.25,
-          6600.0
+          6680.0,
+          6622.75
+        ],
+        "bulliontradingcenter.com": [
+          6695.56,
+          6614.2
         ]
       }
     },
@@ -73,17 +105,27 @@
       "status": "median of agreeing sources",
       "used": [
         "goldbullioneg.com",
-        "isagha.com"
+        "gold-era.eg",
+        "isagha.com",
+        "bulliontradingcenter.com"
       ],
       "dropped": [],
       "candidates": {
         "goldbullioneg.com": [
-          5810,
-          5790
+          5830,
+          5810
+        ],
+        "gold-era.eg": [
+          5840.0,
+          5800.0
         ],
         "isagha.com": [
-          5825.0,
-          5775.0
+          5845.0,
+          5795.0
+        ],
+        "bulliontradingcenter.com": [
+          5859.3,
+          5788.1
         ]
       }
     },
@@ -91,17 +133,22 @@
       "status": "median of agreeing sources",
       "used": [
         "goldbullioneg.com",
+        "gold-era.eg",
         "isagha.com"
       ],
       "dropped": [],
       "candidates": {
         "goldbullioneg.com": [
-          4980,
-          4963
+          4997,
+          4980
+        ],
+        "gold-era.eg": [
+          5005.71,
+          4971.43
         ],
         "isagha.com": [
-          4992.75,
-          4950.0
+          5010.0,
+          4967.25
         ]
       }
     }
