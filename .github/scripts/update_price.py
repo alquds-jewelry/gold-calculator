@@ -542,8 +542,9 @@ def main():
         "source": source_label,
     }
 
-    # GitHub runs this job every 30 minutes (its scheduler often skips runs), but we only
-    # commit when the price changed or the last saved update is ~2 hours old.
+    # The schedule (hourly 12:00-23:00 Cairo, every 3 hours 00:00-09:00) is set by the
+    # triggers. This only skips a run that comes within 40 minutes of the last update
+    # with the same prices, e.g. GitHub's own backup run landing next to a triggered one.
     keys = [k for k in data if k.startswith("karat")]
     same_prices = all(previous.get(k) == data[k] for k in keys)
     if same_prices and prev_time:
@@ -551,7 +552,7 @@ def main():
             since = now - datetime.datetime.fromisoformat(prev_time)
         except ValueError:
             since = datetime.timedelta(days=999)
-        if since < datetime.timedelta(minutes=110):
+        if since < datetime.timedelta(minutes=40):
             set_output("status", "ok")
             set_output("message", "Prices unchanged; nothing to commit")
             return
