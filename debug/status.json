@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-18T23:04:23+02:00",
+  "checked_at": "2026-12-19T00:04:27+02:00",
   "sources": {
     "goldbullioneg.com": {
       "chosen": {
@@ -23,7 +23,7 @@
           "sell": 4954,
           "dir": "after",
           "pos": 2864,
-          "snippet": "عيار 22   6,076   6,055       عيار 21   5,800   5,780       عيار 18   4,971   4,954       عيار 14   3,867   3,853                    الدولار   54.20 ج   بيع 54.10            الأونصة   3,652.02 $   بيع 3,651.52     ▼ 13.70 (0.38"
+          "snippet": "عيار 22   6,076   6,055       عيار 21   5,800   5,780       عيار 18   4,971   4,954       عيار 14   3,867   3,853                    الدولار   54.20 ج   بيع 54.10            الأونصة   3,658.10 $   بيع 3,657.60            الجنيه"
         }
       }
     },
@@ -60,7 +60,16 @@
       }
     },
     "bulliontradingcenter.com": {
-      "chosen": {}
+      "chosen": {
+        "21": [
+          5844.9,
+          5782.9
+        ],
+        "24": [
+          6679.04,
+          6608.2
+        ]
+      }
     }
   },
   "combine": {
@@ -69,7 +78,8 @@
       "used": [
         "goldbullioneg.com",
         "gold-era.eg",
-        "isagha.com"
+        "isagha.com",
+        "bulliontradingcenter.com"
       ],
       "dropped": [],
       "candidates": {
@@ -84,6 +94,10 @@
         "isagha.com": [
           6645.75,
           6588.5
+        ],
+        "bulliontradingcenter.com": [
+          6679.04,
+          6608.2
         ]
       }
     },
@@ -92,7 +106,8 @@
       "used": [
         "goldbullioneg.com",
         "gold-era.eg",
-        "isagha.com"
+        "isagha.com",
+        "bulliontradingcenter.com"
       ],
       "dropped": [],
       "candidates": {
@@ -107,6 +122,10 @@
         "isagha.com": [
           5815.0,
           5765.0
+        ],
+        "bulliontradingcenter.com": [
+          5844.9,
+          5782.9
         ]
       }
     },
