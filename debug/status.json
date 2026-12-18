@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-18T01:31:12+02:00",
+  "checked_at": "2026-12-18T03:04:47+02:00",
   "sources": {
     "goldbullioneg.com": {
       "chosen": {
@@ -23,12 +23,25 @@
           "sell": 4972,
           "dir": "after",
           "pos": 2889,
-          "snippet": "عيار 22   6,097   6,076       عيار 21   5,820   5,800       عيار 18   4,989   4,972       عيار 14   3,880   3,866                    الدولار   54.20 ج   بيع 54.10            الأونصة   3,689.76 $   بيع 3,689.26            الجنيه"
+          "snippet": "عيار 22   6,097   6,076       عيار 21   5,820   5,800       عيار 18   4,989   4,972       عيار 14   3,880   3,866                    الدولار   54.20 ج   بيع 54.10            الأونصة   3,697.96 $   بيع 3,697.46            الجنيه"
         }
       }
     },
     "gold-era.eg": {
-      "chosen": {}
+      "chosen": {
+        "24": [
+          6680.0,
+          6634.29
+        ],
+        "21": [
+          5845.0,
+          5805.0
+        ],
+        "18": [
+          5010.0,
+          4975.71
+        ]
+      }
     },
     "isagha.com": {
       "chosen": {
@@ -47,7 +60,16 @@
       }
     },
     "bulliontradingcenter.com": {
-      "chosen": {}
+      "chosen": {
+        "21": [
+          5832.8,
+          5761.7
+        ],
+        "24": [
+          6665.25,
+          6583.97
+        ]
+      }
     }
   },
   "combine": {
@@ -55,7 +77,9 @@
       "status": "median of agreeing sources",
       "used": [
         "goldbullioneg.com",
-        "isagha.com"
+        "gold-era.eg",
+        "isagha.com",
+        "bulliontradingcenter.com"
       ],
       "dropped": [],
       "candidates": {
@@ -63,9 +87,17 @@
           6651,
           6628
         ],
+        "gold-era.eg": [
+          6680.0,
+          6634.29
+        ],
         "isagha.com": [
           6668.5,
           6611.5
+        ],
+        "bulliontradingcenter.com": [
+          6665.25,
+          6583.97
         ]
       }
     },
@@ -73,7 +105,9 @@
       "status": "median of agreeing sources",
       "used": [
         "goldbullioneg.com",
-        "isagha.com"
+        "gold-era.eg",
+        "isagha.com",
+        "bulliontradingcenter.com"
       ],
       "dropped": [],
       "candidates": {
@@ -81,9 +115,17 @@
           5820,
           5800
         ],
+        "gold-era.eg": [
+          5845.0,
+          5805.0
+        ],
         "isagha.com": [
           5835.0,
           5785.0
+        ],
+        "bulliontradingcenter.com": [
+          5832.8,
+          5761.7
         ]
       }
     },
@@ -91,6 +133,7 @@
       "status": "median of agreeing sources",
       "used": [
         "goldbullioneg.com",
+        "gold-era.eg",
         "isagha.com"
       ],
       "dropped": [],
@@ -98,6 +141,10 @@
         "goldbullioneg.com": [
           4989,
           4972
+        ],
+        "gold-era.eg": [
+          5010.0,
+          4975.71
         ],
         "isagha.com": [
           5001.5,
