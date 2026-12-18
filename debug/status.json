@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-18T12:04:37+02:00",
+  "checked_at": "2026-12-18T13:04:46+02:00",
   "sources": {
     "goldbullioneg.com": {
       "chosen": {
@@ -23,12 +23,25 @@
           "sell": 4954,
           "dir": "after",
           "pos": 2864,
-          "snippet": "عيار 22   6,076   6,055       عيار 21   5,800   5,780       عيار 18   4,971   4,954       عيار 14   3,867   3,853                    الدولار   54.20 ج   بيع 54.10            الأونصة   3,650.99 $   بيع 3,650.49     ▼ 14.73 (0.40"
+          "snippet": "عيار 22   6,076   6,055       عيار 21   5,800   5,780       عيار 18   4,971   4,954       عيار 14   3,867   3,853                    الدولار   54.20 ج   بيع 54.10            الأونصة   3,653.95 $   بيع 3,653.45     ▼ 11.77 (0.32"
         }
       }
     },
     "gold-era.eg": {
-      "chosen": {}
+      "chosen": {
+        "24": [
+          6651.43,
+          6594.29
+        ],
+        "21": [
+          5820.0,
+          5770.0
+        ],
+        "18": [
+          4988.57,
+          4945.71
+        ]
+      }
     },
     "isagha.com": {
       "chosen": {
@@ -55,6 +68,7 @@
       "status": "median of agreeing sources",
       "used": [
         "goldbullioneg.com",
+        "gold-era.eg",
         "isagha.com"
       ],
       "dropped": [],
@@ -62,6 +76,10 @@
         "goldbullioneg.com": [
           6629,
           6606
+        ],
+        "gold-era.eg": [
+          6651.43,
+          6594.29
         ],
         "isagha.com": [
           6657.25,
@@ -73,6 +91,7 @@
       "status": "median of agreeing sources",
       "used": [
         "goldbullioneg.com",
+        "gold-era.eg",
         "isagha.com"
       ],
       "dropped": [],
@@ -80,6 +99,10 @@
         "goldbullioneg.com": [
           5800,
           5780
+        ],
+        "gold-era.eg": [
+          5820.0,
+          5770.0
         ],
         "isagha.com": [
           5825.0,
@@ -91,6 +114,7 @@
       "status": "median of agreeing sources",
       "used": [
         "goldbullioneg.com",
+        "gold-era.eg",
         "isagha.com"
       ],
       "dropped": [],
@@ -98,6 +122,10 @@
         "goldbullioneg.com": [
           4971,
           4954
+        ],
+        "gold-era.eg": [
+          4988.57,
+          4945.71
         ],
         "isagha.com": [
           4992.75,
