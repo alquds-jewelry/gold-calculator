@@ -2,11 +2,13 @@ name: تحديث أسعار الذهب
 
 on:
   schedule:
-    # Main timing comes from a scheduled task that starts this job through
-    # workflow_dispatch: every hour 12:00-23:00 Cairo time, every 3 hours 00:00-09:00.
-    # GitHub's own scheduler skips most runs, so this is only a backup, at the same
-    # hours in UTC (Cairo = UTC+2 in winter).
-    - cron: "7 22,1,4,7,10-21 * * *"
+    # This is now the only automatic trigger (no external scheduler calls
+    # workflow_dispatch anymore). Cairo local time: every hour from 12:00 to
+    # 23:00, and every 6 hours from 00:00 to 11:00 (i.e. at 00:00 and 06:00).
+    # Hours below are in UTC (Cairo = UTC+2 in winter, no DST). If Egypt
+    # resumes summer time (roughly late April-late October, UTC+3), shift
+    # every hour here forward by 1 for that period.
+    - cron: "7 4,10-21,22 * * *"
   workflow_dispatch:        # "Run workflow" button in the Actions tab
   push:
     branches: [main]
