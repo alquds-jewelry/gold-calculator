@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-20T06:04:32+02:00",
+  "checked_at": "2026-12-20T08:05:04+02:00",
   "sources": {
     "goldbullioneg.com": {
       "chosen": {
@@ -60,16 +60,7 @@
       }
     },
     "bulliontradingcenter.com": {
-      "chosen": {
-        "21": [
-          5844.9,
-          5782.9
-        ],
-        "24": [
-          6679.04,
-          6608.2
-        ]
-      }
+      "chosen": {}
     }
   },
   "combine": {
@@ -78,8 +69,7 @@
       "used": [
         "goldbullioneg.com",
         "gold-era.eg",
-        "isagha.com",
-        "bulliontradingcenter.com"
+        "isagha.com"
       ],
       "dropped": [],
       "candidates": {
@@ -94,10 +84,6 @@
         "isagha.com": [
           6628.5,
           6571.5
-        ],
-        "bulliontradingcenter.com": [
-          6679.04,
-          6608.2
         ]
       }
     },
@@ -106,8 +92,7 @@
       "used": [
         "goldbullioneg.com",
         "gold-era.eg",
-        "isagha.com",
-        "bulliontradingcenter.com"
+        "isagha.com"
       ],
       "dropped": [],
       "candidates": {
@@ -122,10 +107,6 @@
         "isagha.com": [
           5800.0,
           5750.0
-        ],
-        "bulliontradingcenter.com": [
-          5844.9,
-          5782.9
         ]
       }
     },
