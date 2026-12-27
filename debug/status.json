@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-27T02:38:23+02:00",
+  "checked_at": "2026-12-27T13:05:10+02:00",
   "sources": {
     "goldbullioneg.com": {
       "chosen": {
@@ -23,7 +23,7 @@
           "sell": 4809,
           "dir": "after",
           "pos": 2963,
-          "snippet": "عيار 21   5,630 ج    بيع 5,610                   عيار 18   4,826 ج    بيع 4,809                   عيار 14   3,753 ج    بيع 3,739                         الدولار        54.02 ج   بيع 53.92           الأونصة        3,6"
+          "snippet": "عيار 21   5,630 ج    بيع 5,610                   عيار 18   4,826 ج    بيع 4,809                   عيار 14   3,753 ج    بيع 3,739                         الدولار        53.93 ج   بيع 53.83           الأونصة        3,6"
         }
       }
     },
@@ -60,7 +60,16 @@
       }
     },
     "bulliontradingcenter.com": {
-      "chosen": {}
+      "chosen": {
+        "21": [
+          5631.6,
+          5570.4
+        ],
+        "24": [
+          6435.4,
+          6365.39
+        ]
+      }
     }
   },
   "combine": {
@@ -69,7 +78,8 @@
       "used": [
         "goldbullioneg.com",
         "gold-era.eg",
-        "isagha.com"
+        "isagha.com",
+        "bulliontradingcenter.com"
       ],
       "dropped": [],
       "candidates": {
@@ -84,6 +94,10 @@
         "isagha.com": [
           6434.25,
           6377.25
+        ],
+        "bulliontradingcenter.com": [
+          6435.4,
+          6365.39
         ]
       }
     },
@@ -92,7 +106,8 @@
       "used": [
         "goldbullioneg.com",
         "gold-era.eg",
-        "isagha.com"
+        "isagha.com",
+        "bulliontradingcenter.com"
       ],
       "dropped": [],
       "candidates": {
@@ -107,6 +122,10 @@
         "isagha.com": [
           5630.0,
           5580.0
+        ],
+        "bulliontradingcenter.com": [
+          5631.6,
+          5570.4
         ]
       }
     },
