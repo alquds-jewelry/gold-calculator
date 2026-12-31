@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-31T20:27:42+02:00",
+  "checked_at": "2026-12-31T21:04:30+02:00",
   "sources": {
     "goldbullioneg.com": {
       "chosen": {
@@ -30,16 +30,16 @@
     "gold-era.eg": {
       "chosen": {
         "24": [
-          6411.43,
-          6365.71
+          6405.71,
+          6360.0
         ],
         "21": [
-          5610.0,
-          5570.0
+          5605.0,
+          5565.0
         ],
         "18": [
-          4808.57,
-          4774.29
+          4804.29,
+          4770.0
         ]
       }
     },
@@ -60,16 +60,7 @@
       }
     },
     "bulliontradingcenter.com": {
-      "chosen": {
-        "21": [
-          5627.0,
-          5565.8
-        ],
-        "24": [
-          6430.14,
-          6360.14
-        ]
-      }
+      "chosen": {}
     }
   },
   "combine": {
@@ -78,8 +69,7 @@
       "used": [
         "goldbullioneg.com",
         "gold-era.eg",
-        "isagha.com",
-        "bulliontradingcenter.com"
+        "isagha.com"
       ],
       "dropped": [],
       "candidates": {
@@ -88,16 +78,12 @@
           6371
         ],
         "gold-era.eg": [
-          6411.43,
-          6365.71
+          6405.71,
+          6360.0
         ],
         "isagha.com": [
           6400.0,
           6342.75
-        ],
-        "bulliontradingcenter.com": [
-          6430.14,
-          6360.14
         ]
       }
     },
@@ -106,8 +92,7 @@
       "used": [
         "goldbullioneg.com",
         "gold-era.eg",
-        "isagha.com",
-        "bulliontradingcenter.com"
+        "isagha.com"
       ],
       "dropped": [],
       "candidates": {
@@ -116,16 +101,12 @@
           5575
         ],
         "gold-era.eg": [
-          5610.0,
-          5570.0
+          5605.0,
+          5565.0
         ],
         "isagha.com": [
           5600.0,
           5550.0
-        ],
-        "bulliontradingcenter.com": [
-          5627.0,
-          5565.8
         ]
       }
     },
@@ -143,8 +124,8 @@
           4779
         ],
         "gold-era.eg": [
-          4808.57,
-          4774.29
+          4804.29,
+          4770.0
         ],
         "isagha.com": [
           4800.0,
