@@ -1,11 +1,11 @@
 {
-  "karat18_buy": 4834.25,
-  "karat21_buy": 5640.0,
-  "karat24_buy": 6445.71,
-  "karat18_sell": 4800.0,
-  "karat21_sell": 5600.0,
-  "karat24_sell": 6400.0,
-  "updated_at": "2027-01-02T18:06:54+02:00",
-  "updated_at_display": "2 يناير 2027 - 6:06 م",
-  "source": "gold-era.eg + goldbullioneg.com + isagha.com"
+  "karat18_buy": 4851.43,
+  "karat21_buy": 5655.0,
+  "karat24_buy": 6462.75,
+  "karat18_sell": 4817,
+  "karat21_sell": 5615.0,
+  "karat24_sell": 6417.18,
+  "updated_at": "2027-01-02T18:53:17+02:00",
+  "updated_at_display": "2 يناير 2027 - 6:53 م",
+  "source": "bulliontradingcenter.com + gold-era.eg + goldbullioneg.com + isagha.com"
 }
